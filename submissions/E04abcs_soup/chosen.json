@@ -1,0 +1,19 @@
+{
+ "system": "E04abcs_soup",
+ "members": [
+  "E04a_clean",
+  "E04b_clean_sp",
+  "E03c",
+  "E04s1_clean_sp"
+ ],
+ "event": "decode",
+ "lm": "reliable_train+religious_train_o4",
+ "alpha": 0.4,
+ "beta": 1.0,
+ "beam": 32,
+ "general_dev": 0.10476,
+ "religious_dev": 0.02768,
+ "select": 0.08009,
+ "seconds": 39.7,
+ "time": "2026-11-30 14:02:04"
+}

@@ -1,0 +1,46 @@
+{
+ "system": "E04_final",
+ "recipe": "E04s1",
+ "lm": "reliable_train+religious_train+general_dev+religious_dev_o4",
+ "holdout": {
+  "E03c": {
+   "reliable_train+religious_train_o4": {
+    "general_holdout": 0.13775,
+    "religious_holdout": 0.04249,
+    "select": 0.10727
+   },
+   "reliable_train+religious_train+general_dev+religious_dev_o4": {
+    "general_holdout": 0.13764,
+    "religious_holdout": 0.03994,
+    "select": 0.10638
+   }
+  },
+  "E04s1": {
+   "reliable_train+religious_train_o4": {
+    "general_holdout": 0.13809,
+    "religious_holdout": 0.04415,
+    "select": 0.10803
+   },
+   "reliable_train+religious_train+general_dev+religious_dev_o4": {
+    "general_holdout": 0.13886,
+    "religious_holdout": 0.042,
+    "select": 0.10786
+   }
+  },
+  "final": {
+   "reliable_train+religious_train_o4": {
+    "general_holdout": 0.13939,
+    "religious_holdout": 0.03626,
+    "select": 0.10639
+   },
+   "reliable_train+religious_train+general_dev+religious_dev_o4": {
+    "general_holdout": 0.13977,
+    "religious_holdout": 0.0347,
+    "select": 0.10615
+   }
+  }
+ },
+ "alpha": 0.3,
+ "beta": 1.0,
+ "beam": 32
+}

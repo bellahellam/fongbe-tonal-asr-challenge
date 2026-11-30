@@ -1,0 +1,24 @@
+# Competition data is confidential (Zindi rules): never commit it.
+*.csv
+*.wav
+*.tar
+audio/
+fongbe_data/
+reports/audit/utterance_index.csv
+reports/audit/text_audit.json
+
+# Models, checkpoints, outputs
+*.pt
+*.bin
+*.safetensors
+*.onnx
+checkpoints/
+outputs/
+runs/
+mlruns/
+
+__pycache__/
+.ipynb_checkpoints/
+__marimo__/
+.DS_Store
+.venv/
